@@ -1,0 +1,24 @@
+{
+  "name": "aquawatch-smart-water-monitor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "IoT-based Smart Water Tank Monitoring System with Cloud Integration — Real-time monitoring and automated control for 5 villages",
+  "scripts": {
+    "dev": "concurrently -n CLOUD,VITE -c blue,green \"node server/index.js\" \"vite\"",
+    "dev:frontend": "vite",
+    "dev:backend": "node server/index.js",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "leaflet": "^1.9.4",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "vite": "^5.4.14"
+  }
+}
